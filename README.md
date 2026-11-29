@@ -47,13 +47,23 @@ I enjoy building reliable software, exploring systems internals, and contributin
 - [OpenAI .NET SDK — #1032](https://github.com/openai/openai-dotnet/pull/1032) — Developer infrastructure and reproducible development environments.
 - [Microsoft Azure SDK for .NET — #62692](https://github.com/Azure/azure-sdk-for-net/pull/62692) — CI/CD workflow reliability and developer tooling.
 
-## Activity
+
+## Contribution Activity
 
 <div align="center">
 
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=cm-collins&bg_color=0D1117&color=58A6FF&line=22D3EE&point=FFFFFF&area=true&hide_border=true" alt="GitHub activity"/>
+<picture>
+  <source media="(prefers-color-scheme: dark)"
+    srcset="https://raw.githubusercontent.com/cm-collins/cm-collins/output/contributions-dark.svg"/>
+  <source media="(prefers-color-scheme: light)"
+    srcset="https://raw.githubusercontent.com/cm-collins/cm-collins/output/contributions.svg"/>
+  <img width="100%"
+    alt="GitHub contribution animation"
+    src="https://raw.githubusercontent.com/cm-collins/cm-collins/output/contributions.svg"/>
+</picture>
 
 </div>
+
 
 <div align="center">
 
