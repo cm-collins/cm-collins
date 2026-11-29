@@ -84,24 +84,6 @@ Dev Container configuration and universal development image improvements.
 [View all merged pull requests](https://github.com/pulls?q=is%3Apr+author%3Acm-collins+is%3Amerged+is%3Apublic)
 
 
-
-## Contribution Activity
-
-<div align="center">
-
-<picture>
-  <source media="(prefers-color-scheme: dark)"
-    srcset="https://raw.githubusercontent.com/cm-collins/cm-collins/output/contributions-dark.svg"/>
-  <source media="(prefers-color-scheme: light)"
-    srcset="https://raw.githubusercontent.com/cm-collins/cm-collins/output/contributions.svg"/>
-  <img width="100%"
-    alt="GitHub contribution animation"
-    src="https://raw.githubusercontent.com/cm-collins/cm-collins/output/contributions.svg"/>
-</picture>
-
-</div>
-
-
 <div align="center">
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:123B65,100:0891B2&height=100&section=footer" alt="Footer"/>
