@@ -42,10 +42,47 @@ I enjoy building reliable software, exploring systems internals, and contributin
 
 <img src="https://skillicons.dev/icons?i=git,github,githubactions,vscode,cmake&theme=dark" alt="Developer tools"/>
 
-## Open Source
 
-- [OpenAI .NET SDK — #1032](https://github.com/openai/openai-dotnet/pull/1032) — Developer infrastructure and reproducible development environments.
-- [Microsoft Azure SDK for .NET — #62692](https://github.com/Azure/azure-sdk-for-net/pull/62692) — CI/CD workflow reliability and developer tooling.
+## Open Source Contributions
+
+<table>
+<tr>
+<td width="65" align="center">
+<img src="https://github.com/openai.png?size=100" width="48" alt="OpenAI"/>
+</td>
+<td>
+
+**OpenAI — .NET SDK**
+
+[![Merged PR](https://img.shields.io/badge/PR%20%231032-Merged-8957E5?style=flat-square&logo=github)](https://github.com/openai/openai-dotnet/pull/1032)
+
+Dev Container setup and reproducible development environments for contributors.
+
+</td>
+</tr>
+
+<tr>
+<td width="65" align="center">
+<img src="https://github.com/Azure.png?size=100" width="48" alt="Microsoft Azure"/>
+</td>
+<td>
+
+**Microsoft — Azure SDK for .NET**
+
+[![Merged PR](https://img.shields.io/badge/PR%20%2362692-Merged-8957E5?style=flat-square&logo=github)](https://github.com/Azure/azure-sdk-for-net/pull/62692)
+
+SDK Build Repair workflow reliability and reproducible CI/CD tooling.
+
+[![Merged PR](https://img.shields.io/badge/PR%20%2355238-Merged-8957E5?style=flat-square&logo=github)](https://github.com/Azure/azure-sdk-for-net/pull/55238)
+
+Dev Container configuration and universal development image improvements.
+
+</td>
+</tr>
+</table>
+
+[View all merged pull requests](https://github.com/pulls?q=is%3Apr+author%3Acm-collins+is%3Amerged+is%3Apublic)
+
 
 
 ## Contribution Activity
